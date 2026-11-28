@@ -14,6 +14,6 @@ After each match, all farms get one breed for the break and the winner gets a se
 
 ### Friends playing from other homes
 
-The host runs the game and server. Use **Open internet route**, allow the game through Windows Firewall if prompted, then **Copy invite** and send it privately to your friends. Friends paste the invite into **Multiplayer → Join tournament**. If automatic mapping is unavailable, forward TCP port 48761 to the host PC and enter the router’s public address before copying the invite. A shared private VPN also works when the router is behind carrier-grade NAT. Close the tournament to stop hosting.
+Start or resume the tournament on the host PC. When **Copy internet invite** lights up, click it and send the whole link privately to your friends. They paste it into **Multiplayer → Join tournament**. The game prepares a Cloudflare connection from the host PC automatically. Each time you reopen the tournament, copy its new invite. **Save & leave** closes the connection and saves the farms. **Direct connection** also supports LAN or VPN games.
 
 Friends can start with a copy of the same Windows executable. If a guest lacks direct repository access, the updater can retrieve the same signed release from the running host using the tournament invite. The game checks its signed manifest, SHA-256, size and Windows version before installing.
