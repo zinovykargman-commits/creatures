@@ -20,4 +20,6 @@ After each match, all farms get one breed for the break and the winner gets a se
 
 Start or resume the tournament on the host PC. When **Copy internet invite** lights up, click it and send the whole link privately to your friends. They paste it into **Multiplayer → Join tournament**. The game prepares a Cloudflare connection from the host PC automatically. Each time you reopen the tournament, copy its new invite. **Save & leave** closes the connection and saves the farms. **Direct connection** also supports LAN or VPN games.
 
+Guests can leave during a fight and use the same invite to rejoin their farm while the host keeps playing. Returning players recover their named creatures, the current fight and the blood already on the arena floor.
+
 Friends can start with a copy of the same Windows executable. If a guest lacks direct repository access, the updater can retrieve the same signed release from the running host using the tournament invite. The game checks its signed manifest, SHA-256, size and Windows version before installing.
