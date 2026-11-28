@@ -10,7 +10,9 @@ Multiplayer runs in the main game window. Choose **Rename creature** in your far
 
 Both farm paths lead into the original solo arena. The fight camera keeps its heading as fighters move and switch targets. Drag to choose your angle. The arena remembers it when you switch views and between matches. Both players and the spectator see the same wounds, airborne blood and floor stains. Rejoining restores stains already on the floor. Fighters stream their full poses at up to 48 updates per second. Large herds load in the background as you return to the farm. Scroll to zoom. **Valley** and **Follow me** return to the outdoor views. All living creatures appear in the farm pen. After breeding, the new hatchling is selected in **Your creatures**. Choose **Inspect creature** for a close look and its parentage.
 
-At home, select a living creature and click **Watch practice fight** before readying up. Each creature gets one replayable exhibition against a standard opponent, using its brain and body from its first practice. Only real tournament bouts count toward wins or deaths. Click **Back to farm** or press Escape when you have seen enough.
+Select a living creature and click **Watch practice fight** while the tournament arena is free. It works from the creature inspector, at the farm, and while ready at either gate. Each creature gets one repeatable exhibition against a standard opponent using its brain and body from the first practice. Your lineup stays ready, and a real match automatically takes over. Press Escape to return early.
+
+The valley has worn meadow paths, stone-paved entrances, and a timber bridge seated on stone banks. The west farm grows grain, the east grows leafy vegetables, and the north grows purple herbs. The practice ring and tournament fights use the original arena.
 
 Two farmers compete per match. Three-player games rotate the competing pair and the third farmer can watch. Only the third match is a simultaneous 2v2. Each competing farmer selects two different living creatures for that match. Teammates collide with each other on the host. They can pass side by side or fly clear, and friendly contact causes no combat damage.
 
