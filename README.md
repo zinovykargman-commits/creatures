@@ -6,7 +6,7 @@
 
 Open **Multiplayer** and choose **Start new multiplayer creature tournament** to host on your Windows PC. Choose two or three farms. Each farm starts with three creatures generated and drawn afresh for that tournament. Resuming restores the same creatures. The first farm to seven match wins takes the tournament. Arena deaths last for the entire tournament.
 
-Choose **Rename creature** in your farm panel to name a founder or offspring. The name is visible to the other farmers and is saved with your tournament.
+Multiplayer runs in the main game window. Choose **Rename creature** in your farm panel to name a founder or offspring there. The name is visible to the other farmers and is saved with your tournament. **Save & leave** returns the host to the multiplayer lobby, where **Return to arena** restores the solo game.
 
 Two farmers compete per match. Three-player games rotate the competing pair and the third farmer can watch. Only the third match is a simultaneous 2v2. Each competing farmer selects two different living creatures for that match.
 
