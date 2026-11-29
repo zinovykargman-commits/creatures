@@ -6,6 +6,8 @@
 
 Open **Multiplayer** and choose **Start new multiplayer creature tournament** to host on your Windows PC. Choose two or three farms. Each farm starts with three creatures generated and drawn afresh for that tournament. Resuming restores the same creatures. The first farm to seven match wins takes the tournament. Arena deaths last for the entire tournament.
 
+Each creature grows its own body. The width and depth at five places along the spine are inherited independently, as are the growth and reach of each local pair of legs. A child can take one parent’s narrow shoulders and the other’s broad hips. Family names track lineage. This anatomy is shared by solo and multiplayer. Saved creatures retain their bodies.
+
 Multiplayer runs in the main game window. Choose **Rename creature** in your farm panel to name a founder or offspring there. The name is visible to the other farmers and is saved with your tournament. **Save & leave** returns the host to the multiplayer lobby, where **Return to arena** restores the solo game.
 
 Both farm paths lead into the original solo arena. The fight camera keeps its heading as fighters move and switch targets. Drag to choose your angle. The arena remembers it when you switch views and between matches. Both players and the spectator see the same wounds, airborne blood and floor stains. Rejoining restores stains already on the floor. Fighters stream their full poses at up to 48 updates per second. Large herds load in the background as you return to the farm. Scroll to zoom. **Valley** and **Follow me** return to the outdoor views. All living creatures appear in the farm pen. After breeding, the new hatchling is selected in **Your creatures**. Choose **Inspect creature** for a close look and its parentage.
