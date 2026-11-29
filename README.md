@@ -6,7 +6,9 @@
 
 Open **Multiplayer** and choose **Start new multiplayer creature tournament** to host on your Windows PC. Choose two or three farms. Each farm starts with three creatures generated and drawn afresh for that tournament. Resuming restores the same creatures. The first farm to seven match wins takes the tournament. Arena deaths last for the entire tournament.
 
-Each creature grows its own body. The width and depth at five places along the spine are inherited independently, as are the growth and reach of each local pair of legs. A child can take one parent’s narrow shoulders and the other’s broad hips. Family names track lineage. This anatomy is shared by solo and multiplayer. Saved creatures retain their bodies.
+Each new creature grows from inherited instructions. A shoot can stop, repeat, fork or fuse with another tip. Eyes can sit on separate tips, a mouth can open in the rim or on a branch, and a tail grows only in some bodies. Offspring can inherit one parent’s branching pattern with the other parent’s armor or gripping tissue. Extra wings compete for tissue with other growth. The same body and joint surfaces appear in solo, practice and multiplayer.
+
+Body shape changes a fight. Low pads can plant and pull, opposing lobes can clamp a rival, and a broad plated rim can push sideways. Click a branch in the anatomy view to see whether its tip has planted and how tightly it is closing. Existing saved adults keep the body they grew with. New founders and offspring use the new growth system.
 
 Multiplayer runs in the main game window. Choose **Rename creature** in your farm panel to name a founder or offspring there. The name is visible to the other farmers and is saved with your tournament. **Save & leave** returns the host to the multiplayer lobby, where **Return to arena** restores the solo game.
 
