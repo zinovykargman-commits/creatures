@@ -8,7 +8,9 @@ Open **Multiplayer** and choose **Start new multiplayer creature tournament** to
 
 Each new creature grows from inherited instructions. A shoot can stop, repeat, fork or fuse with another tip. Eyes can sit on separate tips, a mouth can open in the rim or on a branch, and a tail grows only in some bodies. Offspring can inherit one parent’s branching pattern with the other parent’s armor or gripping tissue. Extra wings compete for tissue with other growth. The same body and joint surfaces appear in solo, practice and multiplayer.
 
-Body shape changes a fight. Low pads can plant and pull, opposing lobes can clamp a rival, and a broad plated rim can push sideways. Click a branch in the anatomy view to see whether its tip has planted and how tightly it is closing. Existing saved adults keep the body they grew with. New founders and offspring use the new growth system.
+Body proportions now give the legs room to plant outside the torso. The chest, waist, hips and branch collars grow together under a smooth coat. A creature can brace on its other feet, draw one limb back, strike with a foot, hand or flexible tip, and recover. Reach, injury, footing and the position of its opponent determine which actions work. Low pads can also anchor a pull, and two tips can close around a rival. Select a branch in the anatomy view to see its ground contact and contraction.
+
+Existing 0.19 farm and solo creatures use their inherited bodies with the updated proportions and control. A tournament already in a fight switches at the next break. Saved practice fights and replays keep their original motion.
 
 Multiplayer runs in the main game window. Choose **Rename creature** in your farm panel to name a founder or offspring there. The name is visible to the other farmers and is saved with your tournament. **Save & leave** returns the host to the multiplayer lobby, where **Return to arena** restores the solo game.
 
